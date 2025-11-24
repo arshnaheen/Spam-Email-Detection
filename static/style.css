@@ -1,0 +1,6 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#afc7f4; color:#333; margin:0; padding:20px;}
+.container { max-width:760px; margin:24px auto; background:white; padding:20px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.2);}
+textarea { width:100%; padding:12px; font-size:16px; border-radius:8px; border:1px solid #ccc; }
+button { background:#d974eb; color:white; border:none; padding:12px 18px; border-radius:8px; cursor:pointer; font-size:16px;}
+button:hover { background:#154bb5; }
+.result { margin-top:15px; padding:14px; background:#bcc7db; border-radius:8px;}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Spam Email Detection</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Spam Email Detection</h1>
+
+    <form id="predict-form">
+      <label for="message">Enter email / SMS text:</label>
+      <textarea id="message" name="message" rows="6" placeholder="Type text here..."></textarea>
+      <button type="submit">Predict</button>
+    </form>
+
+    <div id="result" class="result" style="display:none;">
+      <h3>Prediction</h3>
+      <p><strong>Label:</strong> <span id="label"></span></p>
+      <p><strong>Probability:</strong> <span id="prob"></span></p>
+      <p><strong>Cleaned Input:</strong> <span id="cleaned"></span></p>
+    </div>
+
+    <p><a href="/dashboard">View Dashboard / Metrics</a></p>
+  </div>
+
+<script>
+document.getElementById("predict-form").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const message = document.getElementById("message").value.trim();
+  if (!message) return alert("Please enter text to classify.");
+
+  const res = await fetch("/predict", {
+    method: "POST",
+    headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({message})
+  });
+  const data = await res.json();
+
+  document.getElementById("result").style.display = "block";
+  document.getElementById("label").innerText = data.label;
+  document.getElementById("prob").innerText =
+    data.probability === null ? "N/A" : (data.probability * 100).toFixed(2) + "%";
+  document.getElementById("cleaned").innerText = data.cleaned;
+});
+</script>
+
+</body>
+</html>

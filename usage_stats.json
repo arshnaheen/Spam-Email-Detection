@@ -1,0 +1,88 @@
+{
+  "total": 20,
+  "spam": 15,
+  "ham": 5,
+  "total_predictions": 90,
+  "last_predictions": [
+    {
+      "text": "congratulation you have won a price",
+      "label": "Spam"
+    },
+    {
+      "text": "Oh k...i'm watching here:)",
+      "label": "Ham"
+    },
+    {
+      "text": "Oh k...i'm watching here:)",
+      "label": "Ham"
+    },
+    {
+      "text": "Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075ove",
+      "label": "Spam"
+    },
+    {
+      "text": "congratutions u won the 10 lakhs",
+      "label": "Spam"
+    },
+    {
+      "text": "congratutions",
+      "label": "Ham"
+    },
+    {
+      "text": "arshiya is a final year student",
+      "label": "Ham"
+    },
+    {
+      "text": "arshiya is a final year student",
+      "label": "Ham"
+    },
+    {
+      "text": "arshiya is a final year student",
+      "label": "Ham"
+    },
+    {
+      "text": "buvaneshwari is a 7th sem student",
+      "label": "Ham"
+    },
+    {
+      "text": "congratulations u won 2 lakhs",
+      "label": "Spam"
+    },
+    {
+      "text": "6839002 7374",
+      "label": "Ham"
+    },
+    {
+      "text": "6839002 7374",
+      "label": "Ham"
+    },
+    {
+      "text": "6839002 7374",
+      "label": "Ham"
+    },
+    {
+      "text": "6839002 7374",
+      "label": "Ham"
+    },
+    {
+      "text": "hlandsm jhjqgUS 798Y2",
+      "label": "Ham"
+    },
+    {
+      "text": "Good stuff, will do.",
+      "label": "Ham"
+    },
+    {
+      "text": "PRIVATE! Your 2004 Account Statement for 07742676969 shows 786 unredeemed Bonus Points. To claim call 08719180248 Identifier Code: 45239 Expires",
+      "label": "Spam"
+    },
+    {
+      "text": "13261 8943 hks90",
+      "label": "Ham"
+    },
+    {
+      "text": "124577 8955 hkbk 88",
+      "label": "Ham"
+    }
+  ]
+}

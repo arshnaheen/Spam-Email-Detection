@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dashboard - Spam Detector</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('custom_static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Model Dashboard</h1>
+
+    <section class="card">
+      <h2>Metrics</h2>
+      <table class="metrics">
+        <tr><th>Accuracy</th><td>{{ metrics.accuracy }}</td></tr>
+        <tr><th>Precision</th><td>{{ metrics.precision }}</td></tr>
+        <tr><th>Recall</th><td>{{ metrics.recall }}</td></tr>
+        <tr><th>F1</th><td>{{ metrics.f1 }}</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Usage</h2>
+      <p>Total predictions: {{ usage.total_predictions }}</p>
+      <h3>Last predictions</h3>
+      <ul>
+        {% for item in usage.last_predictions %}
+          <li><strong>{{ item.label }}</strong> — {{ item.text }}</li>
+        {% else %}
+          <li>No predictions yet.</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <p><a href="/">Back to Predict</a></p>
+  </div>
+</body>
+</html>
